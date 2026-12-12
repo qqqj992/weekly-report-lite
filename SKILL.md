@@ -1,8 +1,14 @@
 ---
-name: weekly-report-lite
-description: 将零散的工作记录、待办清单、会议纪要整理成结构化的周报或月报（Markdown/纯文本），包含本周完成、下周计划、问题与风险三个标准部分。当用户要求写周报、月报、工作周报、工作小结，或把零散记录整理成周期性汇报时，应使用本技能。适合作为个人日常汇报的轻量工具。
+name: qqqj992-weekly-report-lite
+version: "1.0.0"
+display_name: "周报月报生成器（免费版）"
+display_name_en: "Weekly Report Generator (Lite)"
+description: "将零散的工作记录、待办清单、会议纪要整理成结构化的周报或月报（Markdown/纯文本），包含本周完成、下周计划、问题与风险三个标准部分。当用户要求写周报、月报、工作周报、工作小结，或把零散记录整理成周期性汇报时，应使用本技能。适合作为个人日常汇报的轻量工具。"
+description_zh: "将零散的工作记录、待办清单、会议纪要整理成结构化的周报或月报，包含本周完成、下周计划、问题与风险三个标准部分。适合个人日常汇报。"
+description_en: "Organize scattered work logs, to-do lists and meeting notes into structured weekly or monthly reports with three sections - completed work, next steps, and issues and risks."
 agent_created: true
 ---
+
 
 # 周报月报生成器（免费版）
 
